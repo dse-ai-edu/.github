@@ -4,7 +4,7 @@ This is the homepage of DSE Education Group led by [Dr. Jiliang Tang](https://ww
 ## Our Papers on AI for Education:
 
 ### 2027
-- Rubric Optimization for LLM-Based Automated Grading with Data Synthesis, ICLR 2027
+- Rubric Optimization for LLM-Based Automated Grading with Data Synthesis, ICLR 2027, [[Paper]](https://arxiv.org/abs/2612.29950)
 
 ### 2026
 - “**Important** You should give me full credits!”: Exploring Prompt Injection Attacks on LLM-Based Automatic Grading Systems, EMNLP 2026, [[Paper]](https://arxiv.org/abs/2606.03090)
